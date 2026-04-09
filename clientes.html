@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <a href="index.html"></a>
+  <title>Clientes</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    form {
+      background-color: #ffffff;
+      padding: 30px;
+      border-radius: 12px;
+      width: 350px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #16a34a;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+      color: #334155;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+      font-size: 14px;
+    }
+
+    textarea {
+      resize: none;
+      height: 70px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #16a34a;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #15803d;
+    }
+  </style>
+</head>
+<body>
+
+  <form>
+    <h2>Datos del Cliente</h2>
+
+    <label for="nombre">Nombre y Apellidos</label>
+    <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre completo">
+
+    <label for="cedula">Número de Cédula</label>
+    <input type="text" id="cedula" name="cedula" placeholder="Ingrese su cédula">
+
+    <label for="telefono">Teléfono</label>
+    <input type="tel" id="telefono" name="telefono" placeholder="Ingrese su teléfono">
+
+    <label for="direccion">Dirección</label>
+    <textarea id="direccion" name="direccion" placeholder="Ingrese su dirección"></textarea>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+</body>
+</html>

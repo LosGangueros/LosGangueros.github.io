@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <form action="Credito.php" method="POST">
+        <h2><em>Solicitar Credito</em></h2>
+      
+            <label for="Nombre">Nombre <span><em>(requerido)</em></span></label>
+            <input type="text" name="Nombre" class="form-input" required/><br><br>
+            <label for="Cedula">Cedula <span><em>(requerido)</em></span></label>
+            <input type="text" name="Cedula" class="form-input" required/><br><br>
+            <label for="Monto">Monto<span><em>(requerido)</em></span></label>
+            <input type="text" name="Monto" class="form-input" required/><br><br>
+            <label for="Plazo">Plazo<span><em>(requerido)</em></span></label>
+            <input type="text" name="Plazo" class="form-input" /><br><br><br>
+            <input class="form-btn" name="submit" type="submit" value="Pedir Crdito" />
+          </p>
+        </form>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+        background-color: #f7f9f6;
+    }
+
+    /* ===== HEADER ===== */
+    header {
+        background-color: #8EE26B;
+        padding: 15px 40px;
+    }
+
+    .nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: white;
+        font-size: 28px;
+        font-weight: bold;
+    }
+
+    .logo img {
+        width: 55px;
+    }
+
+    /* ===== MENU ===== */
+    nav ul {
+        list-style: none;
+        display: flex;
+        gap: 25px;
+    }
+
+    nav ul li {
+        position: relative;
+    }
+
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav ul li:hover .submenu {
+        display: block;
+    }
+
+    .submenu {
+        display: none;
+        position: absolute;
+        top: 30px;
+        background-color: #6CC04A;
+        border-radius: 10px;
+        padding: 10px;
+        min-width: 200px;
+    }
+
+    .submenu a {
+        display: block;
+        padding: 8px;
+        color: white;
+        text-decoration: none;
+    }
+
+    .submenu a:hover {
+        background-color: #5aad3e;
+        border-radius: 5px;
+    }
+
+    /* ===== SECTIONS ===== */
+    section {
+        display: block;
+        padding: 80px 120px;
+    }
+
+    section:target {
+        display: block;
+    }
+
+    h2 {
+        margin-bottom: 30px;
+        font-size: 32px;
+        text-align: center;
+    }
+
+    /* ===== FORMULARIOS ===== */
+    .form-box {
+background-color: #9BEA7B;
+padding: 40px;
+border-radius: 25px;
+width: 100%;
+max-width: 600px;
+margin: auto;
+}
+
+    
+
+    .form-box label {
+        display: block;
+        margin-top: 10px;
+        font-weight: bold;
+    }
+
+    .form-box input,
+    .form-box textarea {
+        width: 100%;
+        padding: 8px;
+        border-radius: 20px;
+        border: none;
+        margin-top: 5px;
+    }
+
+    .form-box button {
+        margin-top: 20px;
+        width: 100%;
+        padding: 10px;
+        border-radius: 25px;
+        border: none;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    .form-box button:hover {
+        background-color: #eaeaea;
+    }
+</style>

@@ -1,0 +1,103 @@
+<HTML>
+    <HEAD>
+     <TITLE>New Document</TITLE>
+    </HEAD>
+    <BODY>
+      <div class="group">
+      <form action="RegistrosClientes.php" method="POST">
+      <h2><em>Formulario Registro de Clientes</em></h2>
+    
+          <label for="Cedula">Cedula <span><em>(requerido)</em></span></label>
+          <input type="text" id="Cedula" name="Cedula" class="form-input" required/><br><br>
+    
+          <label for="Nombre">Nombre <span><em>(requerido)</em></span></label>
+          <input type="text" name="Nombre" class="form-input" required/><br><br>
+          <label for="Edad">Edad <span><em>(requerido)</em></span></label>
+          <input type="text" name="Edad" class="form-input" required/><br><br>
+          <label for="Ciudad">Ciudad <span><em>(requerido)</em></span></label>
+          <input type="text" name="Ciudad" class="form-input" required/><br><br>
+          <label for="Correo">Correo <span><em>(requerido)</em></span></label>
+          <input type="text" name="Correo" class="form-input" required/><br><br>
+    
+          <label for="Telefono">Telefono <span><em>(requerido)</em></span></label>
+          <input type="telefono" name="Telefono" class="form-input" /><br><br><br>
+          <input class="form-btn" name="submit" type="submit" value="Registrar Cliente" />
+        </p>
+      </form>
+    
+    </BODY>
+    </HTML>
+    
+<style>
+  /* Fondo general */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #e6e6e6;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Contenedor del formulario */
+.group {
+    background-color: #8fd36b;
+    padding: 40px 50px;
+    border-radius: 20px;
+    width: 400px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Título */
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: black;
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+    color: black;
+}
+
+/* Texto pequeño requerido */
+label span {
+    font-weight: normal;
+    font-size: 12px;
+}
+
+/* Inputs */
+.form-input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    background-color: #f2f2f2;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+/* Botón */
+.form-btn {
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    background-color: #d9d9d9;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Efecto hover botón */
+.form-btn:hover {
+    background-color: #c0c0c0;
+}
+
+</style>
+

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <section id="quienes" class="seccion">
+        <div class="quienes-container">
+          <h2>¿Quiénes somos?</h2>
+          <p class="quienes-texto">
+            <strong>CrediMAX MCA</strong> es una empresa especializada en créditos para motocicletas
+            y préstamos en efectivo, enfocada en apoyar a personas que buscan mejorar su movilidad
+            y calidad de vida.
+          </p>
+      
+          <p class="quienes-texto">
+            Ofrecemos soluciones financieras accesibles, con procesos rápidos, requisitos mínimos
+            y atención personalizada, siempre con transparencia y confianza.
+          </p>
+      
+          <div class="quienes-cards">
+            <div class="card">
+              <h3>Misión</h3>
+              <p>
+                Brindar créditos justos y accesibles para la compra de motos y préstamos,
+                ayudando a nuestros clientes a alcanzar sus objetivos.
+              </p>
+            </div>
+      
+            <div class="card">
+              <h3>Visión</h3>
+              <p>
+                Ser una empresa líder en financiamiento de motocicletas,
+                reconocida por su confianza, rapidez y compromiso con sus clientes.
+              </p>
+            </div>
+      
+            <div class="card">
+              <h3>Valores</h3>
+              <ul>
+                <li>✔ Transparencia</li>
+                <li>✔ Compromiso</li>
+                <li>✔ Confianza</li>
+                <li>✔ Responsabilidad</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+     
+      <style>
+        /* Contenedor de los cuadros */
+        .quienes-cards {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+          gap: 30px;
+          margin-top: 40px;
+        }
+        
+        /* Cuadros (cards) */
+        .quienes-cards .card {
+          background-color: #ffffff;
+          border-radius: 15px;
+          padding: 30px 25px;
+          box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+          text-align: center;
+          transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        /* Hover bonito */
+        .quienes-cards .card:hover {
+          transform: translateY(-8px);
+          box-shadow: 0 18px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        /* Títulos de los cuadros */
+        .quienes-cards .card h3 {
+          color: #16a34a;
+          font-size: 1.5rem;
+          margin-bottom: 15px;
+        }
+        
+        /* Texto */
+        .quienes-cards .card p,
+        .quienes-cards .card li {
+          color: #334155;
+          font-size: 0.95rem;
+          line-height: 1.6;
+        }
+        
+        /* Lista valores */
+        .quienes-cards .card ul {
+          list-style: none;
+          padding: 0;
+        }
+        
+        .quienes-cards .card ul li {
+          margin-bottom: 8px;
+        }
+        </style>
+        
+        
+        
+        
